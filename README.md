@@ -3,8 +3,6 @@
 A native GTK3 desktop app for managing terminal aliases on Linux.
 Add, edit, delete and run your shell aliases through a clean dark/light UI — no terminal required.
 
-![Alias Manager screenshot](screenshot.png)
-
 ---
 
 ## Features
